@@ -2,7 +2,7 @@ schema_version = "1.0.0"
 
 id = "blender_shapekey_addons"
 
-version = "1.6.0"
+version = "1.7.0"
 
 name = "Blender Shapekey Add-Ons"
 
@@ -18,7 +18,20 @@ tags = ["Mesh", "Object", "User Interface"]
 
 blender_version_min = "4.2.0"
 
-license = ["SPDX:MIT"]
+license = ["SPDX:GPL-3.0-or-later"]
 
 [permissions]
-network = "Check GitHub for latest release"
+network = "Check GitHub for updates and download them on request"
+
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    ".git",
+    "*.zip",
+    "/build.ps1",
+    "/.gitignore",
+    "/__init__.py.backup",
+    "/CODE_REVIEW.md",
+    ".vscode/",
+    "/tests/",
+]
